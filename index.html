@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لالا | مطعم بابلي تراثي — الحلة</title>
+  <meta name="description" content="مطعم لالا البابلي في مدينة الحلة: مطبخ تراثي من أرض الرافدين، مسكوف وقوزي ودولمة، ضيافة هادئة وتفاصيل فخمة. استكشفوا المنيو واحجزوا طاولتكم." />
+  <meta name="theme-color" content="#1A3A46" />
+
+  <meta property="og:title" content="لالا | مطعم بابلي تراثي — الحلة" />
+  <meta property="og:description" content="مذاق بابل الأصيل على مائدتكم. مطبخ تراثي، ضيافة رافدينية، وأجواء هادئة في قلب الحلة." />
+  <meta property="og:image" content="assets/img/hero.jpg" />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/emblem.svg" />
+  <link rel="preload" href="assets/fonts/amiri-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/tajawal-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" as="image" href="assets/img/hero.jpg" />
+  <link rel="stylesheet" href="assets/fonts.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <!-- ===== الشريط العلوي ===== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__item">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        الحلة — بابل، العراق
+      </p>
+      <p class="topbar__item">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+        يومياً: 12 ظهراً — 12 منتصف الليل
+      </p>
+      <p class="topbar__item">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <span dir="ltr">+964 781 234 5678</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- ===== الترويسة ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="لالا — الصفحة الرئيسية">
+        <svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="50" cy="50" r="46" stroke-width="1.6"/>
+            <circle cx="50" cy="50" r="40.5" stroke-width="0.8" opacity=".55"/>
+            <path d="M50 78c-1.6-9.5-1.2-19 0-27" stroke-width="2.2"/>
+            <path d="M50 51C44 44 36 40.5 28 42" stroke-width="1.8"/>
+            <path d="M50 51C45.5 42.5 38.5 37.5 30.5 38" stroke-width="1.8"/>
+            <path d="M50 51c.4-8 .2-14.5-1.5-19" stroke-width="1.8"/>
+            <path d="M50 51c-.4-8 .2-14.5 1.5-19" stroke-width="1.8"/>
+            <path d="M50 51c5.5-8.5 12.5-13.5 20.5-13" stroke-width="1.8"/>
+            <path d="M50 51c6-7 14-10.5 22-9" stroke-width="1.8"/>
+            <circle cx="45.5" cy="55" r="2.1" fill="currentColor" stroke="none"/>
+            <circle cx="54.5" cy="55" r="2.1" fill="currentColor" stroke="none"/>
+            <circle cx="50" cy="59.5" r="2.1" fill="currentColor" stroke="none"/>
+            <path d="M36 82.5c8 3 20 3 28 0" stroke-width="1.5"/>
+            <path d="M24 66.5l4.5 8h-9z" fill="currentColor" stroke="none" opacity=".8"/>
+            <path d="M71.5 66.5l4.5 8h-9z" fill="currentColor" stroke="none" opacity=".8"/>
+          </g>
+        </svg>
+        <span class="brand__text">
+          <strong>لالا</strong>
+          <small>LALA RESTAURANT</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <a href="#story" class="nav__link">القصة</a>
+        <a href="#signature" class="nav__link">الأطباق المميزة</a>
+        <a href="#menu" class="nav__link">المنيو</a>
+        <a href="#details" class="nav__link">المكان</a>
+        <a href="#reserve" class="nav__link">الحجز</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#reserve" class="btn btn--gold btn--sm">احجزوا طاولة</a>
+        <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- قائمة الجوال -->
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <nav class="mobile-menu__nav" aria-label="قائمة الجوال">
+      <a href="#story" class="mobile-menu__link">القصة</a>
+      <a href="#signature" class="mobile-menu__link">الأطباق المميزة</a>
+      <a href="#menu" class="mobile-menu__link">المنيو</a>
+      <a href="#details" class="mobile-menu__link">المكان</a>
+      <a href="#reserve" class="mobile-menu__link">الحجز</a>
+    </nav>
+    <p class="mobile-menu__foot">
+      <span dir="ltr">+964 781 234 5678</span>
+      <span>الحلة — بابل</span>
+    </p>
+  </div>
+
+  <main id="main">
+    <!-- ===== الواجهة الترحيبية ===== -->
+    <section class="hero" id="home">
+      <div class="hero__bg" role="img" aria-label="داخل مطعم لالا: جدار من الطين المكسو الأزرق على طراز بوابة عشتار وإضاءة دافئة"></div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <p class="hero__kicker reveal">أهلاً وسهلاً بكم في لالا</p>
+        <h1 class="hero__title reveal" data-d="1">مذاقُ بابلَ الأصيل<br /><span>على مائدتكم</span></h1>
+        <p class="hero__lead reveal" data-d="2">
+          مطعم بابلي تراثي في قلب مدينة الحلة، نُقدّم أطباق الرافدين كما توارثناها:
+          نارٌ هادئة، ومكوّنات من أرضنا، وكرمُ ضيافةٍ عمره آلاف السنين.
+        </p>
+        <div class="hero__cta reveal" data-d="3">
+          <a href="#menu" class="btn btn--gold">استكشفوا المنيو</a>
+          <a href="#reserve" class="btn btn--ghost">احجزوا طاولة</a>
+        </div>
+      </div>
+      <div class="hero__scrollhint" aria-hidden="true">
+        <span>اكتشفوا المزيد</span>
+        <i></i>
+      </div>
+    </section>
+
+    <!-- ===== القصة ===== -->
+    <section class="section story" id="story">
+      <div class="container story__grid">
+        <div class="story__media reveal">
+          <figure class="framed">
+            <img src="assets/img/story.jpg" alt="مائدة تراثية: صينية نحاسية عليها تمر وخبز رقيق وكأس شاي" loading="lazy" width="800" height="1000" />
+            <figcaption>مأدبة تراثية على الطاولة القديمة</figcaption>
+          </figure>
+        </div>
+        <div class="story__text">
+          <p class="kicker reveal">قصتنا</p>
+          <h2 class="section-title reveal" data-d="1">بيتٌ يُضيف كما كانت بابل تُضيف</h2>
+          <p class="lead reveal" data-d="2">
+            لالا ليس مجرّد مطعم؛ إنه بيتٌ بابلي صغير استُعيدت روحه من الطين والنخيل.
+            منذ افتتاحه، حمل الرسالة نفسها التي عرفت بها أسواق بابل القديمة:
+            أن تكون المائدة موعداً للفرح، وأن يكون الطعام لغةً أقدم من الكتابة.
+          </p>
+          <p class="body reveal" data-d="3">
+            نُعدّ أطباقنا يومياً من مكوّنات أرض الرافدين: رزّ العنبر، وتمر البصرة،
+            وسمك دجلة الطازج، وخبز التنور الذي يُخبز أمامكم عند الفجر.
+            وصفاتنا انتقلت من أمٍّ إلى ابنة، قبل أن تسكن قوائمنا الورقية.
+          </p>
+          <ul class="feature-list">
+            <li class="reveal" data-d="1">
+              <span class="feature-list__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 4 5 4 9a4.5 4.5 0 0 1-9 0c0-2 1-3.5 2-5 .5 1.5 1.5 2 2 2-.5-2 0-4 1-6z"/><path d="M12 21a7 7 0 0 1-7-7c0-2 1-4 2-5"/></svg>
+              </span>
+              <div>
+                <h3>نار الفحم والحطب</h3>
+                <p>مسكوفٌ ومشاويّ تُشوى على نارٍ هادئة، كما في بيوت بغداد القديمة.</p>
+              </div>
+            </li>
+            <li class="reveal" data-d="2">
+              <span class="feature-list__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12c2-4 5-6 8-6s6 2 8 6c-2 1.5-4.5 2-8 2s-6-.5-8-2z"/><path d="M8 12v4M12 12v5M16 12v4"/></svg>
+              </span>
+              <div>
+                <h3>خبز التنور</h3>
+                <p>خبزٌ رقيق يُخبز في تنور الطين يومياً، ويُقدّم ساخناً مع كل طبق.</p>
+              </div>
+            </li>
+            <li class="reveal" data-d="3">
+              <span class="feature-list__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4c-4 1-7 3.5-7 8 0 4 3 7 7 9 4-2 7-5 7-9 0-4.5-3-7-7-8z"/><path d="M12 4v17M9 8c2 1 4 1 6 0"/></svg>
+              </span>
+              <div>
+                <h3>مكوّنات الرافدين</h3>
+                <p>زيت السمسم وتمر البصرة ورزّ العنبر، من أسواق الجنوب إلى مطبخنا.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== الأطباق المميزة ===== -->
+    <section class="section section--tint signature" id="signature">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker reveal">من المطبخ</p>
+          <h2 class="section-title reveal" data-d="1">أطباقٌ تشتهر بها لالا</h2>
+          <p class="section-sub reveal" data-d="2">اخترناها لكم من أكثر ما يطلبه ضيوفنا منذ سنوات</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="assets/img/dish-masgouf.jpg" alt="سمك مسكوف عراقي مشوي على لوح خشبي مع ليمون" loading="lazy" width="800" height="600" />
+              <span class="card__badge">نار الفحم</span>
+            </div>
+            <div class="card__body">
+              <h3>مسكوف عراقي</h3>
+              <p>سمكٌ نهري يُشوى مفتوحاً على فحم الحطب، مع ليمونٍ وصلصة التمر الهندي.</p>
+              <p class="card__price">13,000 <small>د.ع</small></p>
+            </div>
+          </article>
+
+          <article class="card reveal" data-d="1">
+            <div class="card__media">
+              <img src="assets/img/dish-qouzi.jpg" alt="قوزي لحم ضأن مع رز زعفراني ولوز في صينية نحاسية" loading="lazy" width="800" height="600" />
+              <span class="card__badge">الأكثر طلباً</span>
+            </div>
+            <div class="card__body">
+              <h3>قوزي لحم ضأن</h3>
+              <p>لحم ضأن مطهوٌّ على نارٍ هادئة فوق رزٍّ زعفراني مع اللوز والصنوبر.</p>
+              <p class="card__price">11,500 <small>د.ع</small></p>
+            </div>
+          </article>
+
+          <article class="card reveal" data-d="2">
+            <div class="card__media">
+              <img src="assets/img/dish-dolma.jpg" alt="دولمة ورق عنب وفلفل محشوة في وعاء فخاري" loading="lazy" width="800" height="600" />
+              <span class="card__badge">نباتي</span>
+            </div>
+            <div class="card__body">
+              <h3>دولمة ورق عنب</h3>
+              <p>ورق عنب محشوّ بالرز واللحم والبهارات، يُطهى على نارٍ هادئة مع الليمون.</p>
+              <p class="card__price">6,500 <small>د.ع</small></p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="assets/img/dish-kebab.jpg" alt="أسياخ كباب عراقي مشوية مع بندورة مشوية" loading="lazy" width="800" height="600" />
+              <span class="card__badge">نار الفحم</span>
+            </div>
+            <div class="card__body">
+              <h3>كباب عراقي</h3>
+              <p>لحم مفروم متبل يُشوى على الفحم، مع بندورةٍ وبصل وسماق.</p>
+              <p class="card__price">9,500 <small>د.ع</small></p>
+            </div>
+          </article>
+
+          <article class="card reveal" data-d="1">
+            <div class="card__media">
+              <img src="assets/img/dish-tashreeb.jpg" alt="تشريب لحم: خبز مغموس بمرق لحم في وعاء فخاري" loading="lazy" width="800" height="600" />
+            </div>
+            <div class="card__body">
+              <h3>تشريب لحم</h3>
+              <p>طبقات خبز تنور مغموسة بمرق لحمٍ غني مع الخضار والحمص.</p>
+              <p class="card__price">8,500 <small>د.ع</small></p>
+            </div>
+          </article>
+
+          <article class="card reveal" data-d="2">
+            <div class="card__media">
+              <img src="assets/img/dish-kleicha.jpg" alt="كليجة تمر على طبق فخاري بجانب كأس شاي" loading="lazy" width="800" height="600" />
+              <span class="card__badge">حلى بيتية</span>
+            </div>
+            <div class="card__body">
+              <h3>كليجة تمر</h3>
+              <p>عجينة هشة محشوة بتمرٍ متبلٍ بالهيل، تُخبز في فرن الطين.</p>
+              <p class="card__price">3,500 <small>د.ع</small></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== المنيو ===== -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker reveal">المنيو</p>
+          <h2 class="section-title reveal" data-d="1">مائدة لالا</h2>
+          <p class="section-sub reveal" data-d="2">القائمة تتغيّر مع المواسم · الأسعار بالدينار العراقي</p>
+        </header>
+
+        <div class="filters reveal" id="filters" role="group" aria-label="تصفية المنيو">
+          <button class="filter is-active" data-filter="all" aria-pressed="true">الكل</button>
+          <button class="filter" data-filter="appetizers" aria-pressed="false">المقبلات</button>
+          <button class="filter" data-filter="mains" aria-pressed="false">الأطباق الرئيسية</button>
+          <button class="filter" data-filter="desserts" aria-pressed="false">الحلويات</button>
+          <button class="filter" data-filter="drinks" aria-pressed="false">المشروبات</button>
+        </div>
+
+        <div class="menu-list" id="menuList">
+          <section class="menu-group reveal" data-cat="appetizers">
+            <h3 class="menu-group__title">المقبلات</h3>
+            <ul>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>دولمة ورق عنب</h4><span class="dots"></span><p class="price">6,500</p></div>
+                <p class="menu-item__desc">ورق عنب محشوّ بالرز واللحم والبهارات، مع ليمونٍ وزيت زيتون</p>
+                <span class="tag">نباتي</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>كبة حلة</h4><span class="dots"></span><p class="price">7,500</p></div>
+                <p class="menu-item__desc">برغل معجون يُملأ بلحمٍ مفرومٍ وجوز، ويُقلى حتى القرمشة</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>متبل باذنجان</h4><span class="dots"></span><p class="price">5,500</p></div>
+                <p class="menu-item__desc">باذنجان مشويٌّ على الفحم مع طحينةٍ وثوم وليمون</p>
+                <span class="tag">نباتي</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>فتوش بابلي</h4><span class="dots"></span><p class="price">5,000</p></div>
+                <p class="menu-item__desc">خبز محمّص وخيار وطماطم وسماق ونعناع على طريقة الفلاحين</p>
+                <span class="tag">نباتي</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>حمص بالطحينة</h4><span class="dots"></span><p class="price">4,500</p></div>
+                <p class="menu-item__desc">حمص كريمي بالطحينة وزيت الزيتون وورقة نعناع</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="menu-group reveal" data-cat="mains">
+            <h3 class="menu-group__title">الأطباق الرئيسية</h3>
+            <ul>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>مسكوف عراقي</h4><span class="dots"></span><p class="price">13,000</p></div>
+                <p class="menu-item__desc">سمك نهري مشويٌّ مفتوحاً على فحم الحطب، مع ليمون وصلصة التمر الهندي وخبز تنور</p>
+                <span class="tag tag--gold">الأكثر طلباً</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>قوزي لحم ضأن</h4><span class="dots"></span><p class="price">11,500</p></div>
+                <p class="menu-item__desc">لحم ضأن مطهوٌّ على نارٍ هادئة مع رزٍّ زعفراني ولوزٍ وصنوبر</p>
+                <span class="tag tag--gold">يُعدّ عند الطلب</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>تشريب لحم</h4><span class="dots"></span><p class="price">8,500</p></div>
+                <p class="menu-item__desc">خبز تنور مغموس بمرق لحمٍ غني مع الخضار والحمص</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>كباب عراقي</h4><span class="dots"></span><p class="price">9,500</p></div>
+                <p class="menu-item__desc">لحم مفروم متبل يُشوى على الفحم مع بندورة وبصل وسماق</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>برياني عراقي</h4><span class="dots"></span><p class="price">9,000</p></div>
+                <p class="menu-item__desc">رز متبل بالكاري والزعفران مع دجاجٍ متبلٍّ ولبنٍ رائب</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>پاچة</h4><span class="dots"></span><p class="price">10,000</p></div>
+                <p class="menu-item__desc">رأس خروف مطهوٌّ ببطء على الطريقة البغدادية، مع خبزٍ وليمون</p>
+                <span class="tag">طبق الصباح</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="menu-group reveal" data-cat="desserts">
+            <h3 class="menu-group__title">الحلويات</h3>
+            <ul>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>كليجة تمر</h4><span class="dots"></span><p class="price">3,500</p></div>
+                <p class="menu-item__desc">عجينة هشة محشوة بتمرٍ متبلٍ بالهيل، تُخبز في فرن الطين</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>مهلبية ورد</h4><span class="dots"></span><p class="price">4,000</p></div>
+                <p class="menu-item__desc">مهلبية ناعمة بماء الورد وزهور الربيع</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>حلاوة طحينية بالفستق</h4><span class="dots"></span><p class="price">3,500</p></div>
+                <p class="menu-item__desc">على الطريقة الموصلية، مع شايٍ أو قهوة</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="menu-group reveal" data-cat="drinks">
+            <h3 class="menu-group__title">المشروبات</h3>
+            <ul>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>شاي عراقي أصيل</h4><span class="dots"></span><p class="price">1,000</p></div>
+                <p class="menu-item__desc">شايٌ أحمر يُغلى على نارٍ هادئة ويُقدّم في قدح</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>قهوة عربية بالهيل</h4><span class="dots"></span><p class="price">1,500</p></div>
+                <p class="menu-item__desc">تُحمّص وتُطحن يومياً، وتُصبّ على المهلة</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>عصير رمان طبيعي</h4><span class="dots"></span><p class="price">2,500</p></div>
+                <p class="menu-item__desc">رمان الموسم، يُعصر عند الطلب</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>ليمون بالنعناع</h4><span class="dots"></span><p class="price">2,000</p></div>
+                <p class="menu-item__desc">منعشٌ بأوراق النعناع الطازجة</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h4>تمر وليبن</h4><span class="dots"></span><p class="price">2,000</p></div>
+                <p class="menu-item__desc">مشروب البادية: التمر يُخفق مع لبنٍ بارد</p>
+              </li>
+            </ul>
+          </section>
+        </div>
+
+        <p class="menu-note reveal">للمجموعات الكبيرة والمناسبات الخاصة، نُجهّز قوائم خاصة عند الطلب — تواصلوا معنا قبل يومين على الأقل.</p>
+      </div>
+    </section>
+
+    <!-- ===== الأجواء ===== -->
+    <section class="section section--dark ambiance">
+      <div class="container">
+        <figure class="quote reveal">
+          <blockquote>«في بابل، لم تكن المائدة سُدىً؛<br />كانت احتفالاً بالحياة.»</blockquote>
+          <figcaption>— من دفتر ضيافة لالا</figcaption>
+        </figure>
+        <div class="ambiance__grid">
+          <figure class="ambiance__item reveal">
+            <img src="assets/img/courtyard.jpg" alt="فناء مطعم مع نخلة ونافورة وفوانيس عند الغسق" loading="lazy" width="800" height="600" />
+            <figcaption>فناء النخيل — مكان الهادئة لمسائية صيفية</figcaption>
+          </figure>
+          <figure class="ambiance__item reveal" data-d="1">
+            <img src="assets/img/brick-detail.jpg" alt="نقوش الطين المكسو بأزرق بوابة عشتار" loading="lazy" width="800" height="600" />
+            <figcaption>جدار لالا المستوحى من الطين المكسوّ لبوابة عشتار</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== التفاصيل ===== -->
+    <section class="section details" id="details">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker reveal">تفاصيل المكان</p>
+          <h2 class="section-title reveal" data-d="1">نحب أن نراكم</h2>
+        </header>
+
+        <div class="details__grid">
+          <article class="detail-card reveal">
+            <span class="detail-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            </span>
+            <h3>الموقع</h3>
+            <p>الحلة — محافظة بابل، العراق</p>
+            <a class="detail-card__link" href="https://www.google.com/maps/search/?api=1&query=Babil,+Hillah,+Iraq" target="_blank" rel="noopener">
+              اعرض الاتجاهات على الخريطة
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="detail-card reveal" data-d="1">
+            <span class="detail-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+            </span>
+            <h3>ساعات العمل</h3>
+            <p>يومياً: 12 ظهراً — 12 منتصف الليل</p>
+            <p class="detail-card__muted">المطبخ يُطفأ قبل الإغلاق بساعة لإعداد الطلبات الأخيرة</p>
+          </article>
+
+          <article class="detail-card reveal" data-d="2">
+            <span class="detail-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            </span>
+            <h3>التواصل والحجز</h3>
+            <p><a href="tel:+9647812345678" dir="ltr">+964 781 234 5678</a></p>
+            <p class="detail-card__muted">واتساب متاح على نفس الرقم لأوقات العمل</p>
+          </article>
+        </div>
+
+        <aside class="details__note reveal">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+          <p>يُفضّل الحجز المسبق للمجموعات الكبيرة، ولأطباق المسكوف والقوزي التي تُعدّ عند الطلب لتُقدَّم طازجة. تتوفر مواقف خاصة بالضيوف عند المدخل.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== الحجز ===== -->
+    <section class="section section--dark reserve" id="reserve">
+      <div class="container reserve__grid">
+        <div class="reserve__intro">
+          <p class="kicker kicker--gold reveal">احجزوا طاولة</p>
+          <h2 class="section-title reveal" data-d="1">مائدتنا تنتظركم</h2>
+          <p class="lead lead--light reveal" data-d="2">
+            اتركوا بياناتكم وسيتواصل معكم فريق الاستقبال لتأكيد الحجز.
+            لطلبات المجموعات والمناسبات، نرجو الحجز قبل يومين على الأقل.
+          </p>
+          <ul class="reserve__points">
+            <li class="reveal" data-d="1">تأكيدٌ هاتفيٌّ من فريق الاستقبال بعد استلام الطلب مباشرة</li>
+            <li class="reveal" data-d="2">نُعدّ مسكوف وقوزي الطلبات المسبقة لتُقدَّم طازجة على المائدة</li>
+            <li class="reveal" data-d="3">قاعة هادئة للعائلات، وفناء خارجي للهواء الطلق</li>
+          </ul>
+          <div class="reserve__alt reveal" data-d="2">
+            <p>تفضّلون الاتصال المباشر؟</p>
+            <a href="tel:+9647812345678" class="reserve__phone" dir="ltr">+964 781 234 5678</a>
+          </div>
+        </div>
+
+        <div class="reserve__formwrap reveal" data-d="1">
+          <form class="form" id="reservationForm" novalidate>
+            <h3 class="form__title">نموذج حجز طاولة</h3>
+
+            <div class="field">
+              <label for="name">الاسم الكامل <em>*</em></label>
+              <input type="text" id="name" name="name" autocomplete="name" required />
+              <p class="field__error" data-for="name">الرجاء إدخال الاسم الكامل</p>
+            </div>
+
+            <div class="field">
+              <label for="phone">رقم الهاتف <em>*</em></label>
+              <input type="tel" id="phone" name="phone" inputmode="tel" autocomplete="tel" required />
+              <p class="field__error" data-for="phone">الرجاء إدخال رقم هاتف صحيح</p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="date">تاريخ الحجز <em>*</em></label>
+                <input type="date" id="date" name="reservation_date" required />
+                <p class="field__error" data-for="date">الرجاء اختيار تاريخ الحجز</p>
+              </div>
+              <div class="field">
+                <label for="time">وقت الحجز <em>*</em></label>
+                <input type="time" id="time" name="reservation_time" required />
+                <p class="field__error" data-for="time">الرجاء اختيار وقت الحجز</p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="guests">عدد الضيوف <em>*</em></label>
+              <input type="number" id="guests" name="guests" min="1" max="30" step="1" value="2" required />
+              <p class="field__error" data-for="guests">عدد الضيوف بين 1 و 30</p>
+            </div>
+
+            <div class="field">
+              <label for="notes">ملاحظات خاصة <span>(اختياري)</span></label>
+              <textarea id="notes" name="notes" rows="3" placeholder="مناسبة خاصة، متطلبات غذائية، كرسي أطفال…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--gold btn--block" id="submitBtn">
+              <span class="btn__label">أرسل طلب الحجز</span>
+            </button>
+
+            <p class="form-status form-status--success" id="formSuccess" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9"/></svg>
+              استلمنا طلبكم بنجاح. سيتواصل معكم فريق الاستقبال لتأكيد الحجز قريباً.
+            </p>
+            <p class="form-status form-status--error" id="formError" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+              <span id="formErrorText">تعذّر إرسال الطلب. الرجاء المحاولة لاحقاً أو الاتصال بنا مباشرة.</span>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== التذييل ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="brand brand--footer">
+          <svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="50" cy="50" r="46" stroke-width="1.6"/>
+              <circle cx="50" cy="50" r="40.5" stroke-width="0.8" opacity=".55"/>
+              <path d="M50 78c-1.6-9.5-1.2-19 0-27" stroke-width="2.2"/>
+              <path d="M50 51C44 44 36 40.5 28 42" stroke-width="1.8"/>
+              <path d="M50 51C45.5 42.5 38.5 37.5 30.5 38" stroke-width="1.8"/>
+              <path d="M50 51c.4-8 .2-14.5-1.5-19" stroke-width="1.8"/>
+              <path d="M50 51c-.4-8 .2-14.5 1.5-19" stroke-width="1.8"/>
+              <path d="M50 51c5.5-8.5 12.5-13.5 20.5-13" stroke-width="1.8"/>
+              <path d="M50 51c6-7 14-10.5 22-9" stroke-width="1.8"/>
+              <circle cx="45.5" cy="55" r="2.1" fill="currentColor" stroke="none"/>
+              <circle cx="54.5" cy="55" r="2.1" fill="currentColor" stroke="none"/>
+              <circle cx="50" cy="59.5" r="2.1" fill="currentColor" stroke="none"/>
+              <path d="M36 82.5c8 3 20 3 28 0" stroke-width="1.5"/>
+              <path d="M24 66.5l4.5 8h-9z" fill="currentColor" stroke="none" opacity=".8"/>
+              <path d="M71.5 66.5l4.5 8h-9z" fill="currentColor" stroke="none" opacity=".8"/>
+            </g>
+          </svg>
+          <span class="brand__text">
+            <strong>لالا</strong>
+            <small>LALA RESTAURANT</small>
+          </span>
+        </div>
+        <p class="footer__tag">مطعم بابلي تراثي — مذاق الرافدين الأصيل في قلب الحلة.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="روابط التذييل">
+        <h4>روابط سريعة</h4>
+        <a href="#story">القصة</a>
+        <a href="#signature">الأطباق المميزة</a>
+        <a href="#menu">المنيو</a>
+        <a href="#details">المكان</a>
+        <a href="#reserve">الحجز</a>
+      </nav>
+
+      <div class="footer__col">
+        <h4>ساعات العمل</h4>
+        <p>يومياً: 12 ظهراً — 12 منتصف الليل</p>
+        <p class="footer__muted">المطبخ يُطفأ قبل الإغلاق بساعة</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>تواصلوا معنا</h4>
+        <p><a href="tel:+9647812345678" dir="ltr">+964 781 234 5678</a></p>
+        <p class="footer__muted">الحلة — بابل، العراق</p>
+        <a class="detail-card__link detail-card__link--gold" href="https://www.google.com/maps/search/?api=1&query=Babil,+Hillah,+Iraq" target="_blank" rel="noopener">الاتجاهات على الخريطة</a>
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <div class="container footer__bar-inner">
+        <p>© <span id="year">2027</span> مطعم لالا — جميع الحقوق محفوظة</p>
+        <p class="footer__muted">نار الفحم تُضاء يومياً عند الظهر</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
